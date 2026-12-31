@@ -67,6 +67,6 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "nn-racing.slnx",
+    "dotnet.defaultSolution": "neural-networks.slnx",
     "dotnet.enableWorkspaceBasedDevelopment": false
 }
